@@ -1,0 +1,150 @@
+html{ scroll-behavior: smooth; }
+
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: #cfe9ff;
+  color:#0b1b2a;
+}
+
+
+.top{
+  background:#6fb7ff;
+  padding:10px 14px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo{
+  margin:0;
+}
+
+nav a{
+  color:#0b1b2a;
+  text-decoration:none;
+  margin-left:10px;
+  padding:6px 8px;
+  background:#ffffffa8;
+  border-radius:6px;
+}
+
+
+.block{
+  background:white;
+  margin:12px;
+  padding:14px;
+  border-radius:10px;
+}
+
+
+.digits span{
+  display:inline-block;
+  background:#e7f3ff;
+  border:1px solid #b6d9ff;
+  padding:6px 10px;
+  margin:4px;
+  border-radius:8px;
+  animation: upDown 1.6s infinite;
+}
+.digits span:nth-child(2n){ animation-delay: .2s; }
+.digits span:nth-child(3n){ animation-delay: .35s; }
+
+@keyframes upDown{
+  0%,100%{ transform: translateY(0); }
+  50%{ transform: translateY(-6px); }
+}
+
+
+.t{
+  width:100%;
+  border-collapse: collapse;
+  margin-top:10px;
+}
+.t th, .t td{
+  border:1px solid #b6d9ff;
+  padding:8px;
+  text-align:left;
+}
+.t th{
+  background:#e7f3ff;
+}
+
+
+.box{
+  width:80px;
+  height:80px;
+  border-radius:12px;
+  background:#6fb7ff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:34px;
+  font-weight:bold;
+  margin-top: 10px;
+}
+
+
+.spin{
+  animation: spin 1.8s linear infinite;
+}
+@keyframes spin{
+  to{ transform: rotate(360deg); }
+}
+
+
+.track{
+  height:90px;
+  margin-top:10px;
+  position:relative;
+  background:#e9f5ff;
+  border:1px solid #b6d9ff;
+  border-radius:10px;
+  overflow:hidden;
+}
+.move{
+  position:absolute;
+  left:0;
+  top:5px;
+  animation: moveX 2.2s ease-in-out infinite;
+}
+@keyframes moveX{
+  0%{ transform: translateX(0); }
+  50%{ transform: translateX(320px); }
+  100%{ transform: translateX(0); }
+}
+
+
+.fade{
+  animation: fade 1.6s ease-in-out infinite;
+}
+@keyframes fade{
+  0%,100%{ opacity:1; }
+  50%{ opacity:0.2; }
+}
+
+
+.toTop{
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #6fb7ff;
+  color: #0b1b2a;
+  display: none; 
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+.toTop:hover{
+  background: #4ea6ff;
+}

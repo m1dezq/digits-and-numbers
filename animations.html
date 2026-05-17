@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Анімації — Цифри</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <h2 class="logo">Анімації</h2>
+  <nav>
+    <a href="index.html">Назад</a>
+    <a href="#a1">Крутиться</a>
+    <a href="#a2">Рухається</a>
+    <a href="#a3">Зникає</a>
+  </nav>
+</header>
+
+<section class="block" id="a1">
+  <h2>1) Обертання</h2>
+  <div class="box spin">7</div>
+</section>
+
+<section class="block" id="a2">
+  <h2>2) Рух зліва направо</h2>
+  <div class="track">
+    <div class="box move">3</div>
+  </div>
+</section>
+
+<section class="block" id="a3">
+  <h2>3) Зникання / поява</h2>
+  <div class="box fade">0</div>
+</section>
+
+
+<button class="toTop" id="toTop" title="Вгору">↑</button>
+
+<script>
+  const btn = document.getElementById("toTop");
+
+  
+  window.addEventListener("scroll", () => {
+    btn.style.display = window.scrollY > 250 ? "flex" : "none";
+  });
+
+  
+  btn.addEventListener("click", () => {
+    const target = document.querySelector("#a1");
+    const header = document.querySelector(".top");
+    const headerH = header ? header.offsetHeight : 0;
+
+    const y = target.getBoundingClientRect().top + window.scrollY - headerH - 10;
+    window.scrollTo({ top: y, behavior: "smooth" });
+  });
+</script>
+
+</body>
+</html>

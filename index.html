@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Цифри</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <h2 class="logo">Цифри</h2>
+  <nav>
+    <a href="#about">Про</a>
+    <a href="#types">Види</a>
+    <a href="#parity">Парність</a>
+    <a href="#prime">Прості</a>
+    <a href="#examples">Приклади</a>
+    <a href="#systems">Системи</a>
+    <a href="#use">Де використовують</a>
+    <a href="animations.html">Анімації</a>
+  </nav>
+</header>
+
+<section class="block" id="about">
+  <h1>Цифри та числа</h1>
+  <p>
+    <b>Цифри</b> — це символи для запису чисел (0–9).<br>
+    <b>Числа</b> — це математичні об’єкти, які описують кількість, порядок або значення.
+  </p>
+  <p>
+    Наприклад, число <b>2025</b> складається з цифр <b>2,0,2,5</b>.
+    А число <b>3.14</b> також записується цифрами, але містить десяткову кому (крапку).
+  </p>
+
+  <div class="digits">
+    <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span>
+    <span>5</span><span>6</span><span>7</span><span>8</span><span>9</span>
+  </div>
+</section>
+
+<section class="block" id="types">
+  <h2>Види чисел (коротко)</h2>
+  <ul>
+    <li><b>Натуральні</b>: 1, 2, 3, ... (в деяких курсах ще й 0)</li>
+    <li><b>Цілі</b>: ..., -2, -1, 0, 1, 2, ...</li>
+    <li><b>Раціональні</b>: a/b (де a і b — цілі, b ≠ 0), приклад: 1/2, -7/3</li>
+    <li><b>Ірраціональні</b>: √2, π (не записуються як звичайний дріб a/b)</li>
+    <li><b>Дійсні</b>: усі числа на числовій прямій (раціональні + ірраціональні)</li>
+    <li><b>Комплексні</b>: a + bi (де i² = -1), приклад: 2 + 3i</li>
+  </ul>
+</section>
+
+<section class="block" id="parity">
+  <h2>Парні та непарні числа</h2>
+  <p>
+    <b>Парні</b> — діляться на 2 без остачі: 0, 2, 4, 6, 8, 10, 12…<br>
+    <b>Непарні</b> — не діляться на 2 без остачі: 1, 3, 5, 7, 9, 11…
+  </p>
+  <p>
+    Ознака дуже проста: якщо остання цифра числа — <b>0,2,4,6,8</b>, то воно парне.
+  </p>
+</section>
+
+<section class="block" id="prime">
+  <h2>Прості та складені числа</h2>
+  <p>
+    <b>Просте число</b> має рівно два дільники: 1 і саме число. Приклади: 2, 3, 5, 7, 11, 13…
+  </p>
+  <p>
+    <b>Складене число</b> має більше дільників. Приклади: 4 (1,2,4), 6 (1,2,3,6), 12…
+  </p>
+  <p>
+    <b>Важливо:</b> число 1 не є простим (бо має лише один дільник).
+  </p>
+</section>
+
+<section class="block" id="examples">
+  <h2>Приклади запису чисел і обчислень</h2>
+
+  <h3>Позиційний запис</h3>
+  <p>
+    У десятковій системі кожна позиція — степінь 10.<br>
+    Наприклад: <b>734 = 7·10² + 3·10¹ + 4·10⁰</b>
+  </p>
+
+  <h3>Трохи прикладів</h3>
+  <table class="t">
+    <tr>
+      <th>Десяткова</th>
+      <th>Двійкова</th>
+      <th>Пояснення</th>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>101₂</td>
+      <td>4 + 1</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>1011₂</td>
+      <td>8 + 2 + 1</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>10000₂</td>
+      <td>2⁴</td>
+    </tr>
+  </table>
+
+  <h3>Округлення</h3>
+  <p>
+    Округлення — це наближений запис числа.<br>
+    Приклад: 3.14159 ≈ 3.14 (до сотих).
+  </p>
+</section>
+
+<section class="block" id="systems">
+  <h2>Системи числення</h2>
+  <p><b>Десяткова</b> — 0–9 (звична).</p>
+  <p><b>Двійкова</b> — 0 і 1 (для комп’ютерів).</p>
+  <p><b>Шістнадцяткова</b> — 0–9 і A–F (часто в програмуванні).</p>
+  <p>
+    Приклад: 1011₂ = 11₁₀<br>
+    Приклад: FF₁₆ = 255₁₀
+  </p>
+</section>
+
+<section class="block" id="use">
+  <h2>Де числа використовують у житті</h2>
+  <ul>
+    <li><b>Фінанси:</b> ціни, знижки, відсотки, кредити</li>
+    <li><b>ІТ:</b> кодування, двійкова система, адреси пам’яті</li>
+    <li><b>Фізика:</b> вимірювання (час, маса, напруга, частота)</li>
+    <li><b>Статистика:</b> середні значення, графіки, аналіз даних</li>
+    <li><b>Побут:</b> рецепти, час, температура, дистанція</li>
+  </ul>
+</section>
+
+
+<button class="toTop" id="toTop" title="Вгору">↑</button>
+
+<script>
+  const btn = document.getElementById("toTop");
+
+ 
+  window.addEventListener("scroll", () => {
+    btn.style.display = window.scrollY > 300 ? "flex" : "none";
+  });
+
+  
+  btn.addEventListener("click", () => {
+    const target = document.querySelector("#about"); 
+    const header = document.querySelector(".top");   
+    const headerH = header ? header.offsetHeight : 0;
+
+    
+    const y = target.getBoundingClientRect().top + window.scrollY - headerH - 10;
+
+    window.scrollTo({ top: y, behavior: "smooth" });
+  });
+</script>
+
+</body>
+</html>
